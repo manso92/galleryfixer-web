@@ -1,4 +1,4 @@
-/* Estilo común de las páginas públicas de PhotoFixer. Sigue el modo claro u oscuro del sistema. */
+/* Estilo común de las páginas públicas de GalleryFixer. Sigue el modo claro u oscuro del sistema. */
 :root { color-scheme: light dark; --acento: #e0703a; --texto: #1d1d1f; --suave: #6e6e73; --fondo: #ffffff; --borde: #d2d2d7; }
 @media (prefers-color-scheme: dark) { :root { --texto: #f5f5f7; --suave: #a1a1a6; --fondo: #1c1c1e; --borde: #3a3a3c; } }
 * { box-sizing: border-box; }
